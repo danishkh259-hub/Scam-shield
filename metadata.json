@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "AI-powered scam detection and cybersecurity awareness platform analyzing suspicious messages, emails, URLs, and screenshots with explainable risk scores and verified safe actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
